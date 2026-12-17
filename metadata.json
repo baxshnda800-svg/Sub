@@ -1,0 +1,6 @@
+{
+  "name": "KurdSub Studio",
+  "description": "AI YouTube subtitle generator and multi-engine translator for Kurdish Sorani, Kurmanji, and 85+ world languages with full typography, positioning, and long-video chunking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
